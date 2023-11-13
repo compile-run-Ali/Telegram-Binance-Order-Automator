@@ -1,14 +1,14 @@
 /__pycache__
-/.vscode
 /venv
 'fahadzaheer'.session
 config.ini
 *_config.ini
 
-.env
 
 changes.txt
 
 /data
 *.session
 *.session-journal
+config.bat
+node_modules
